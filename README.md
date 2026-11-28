@@ -1,4 +1,7 @@
-## Hi there 👋
+## Hi, I am Ruben Gonzalez 👋
+
+Data Engineer with experience in BI.
+Passionate about data. SQL and Python developer.
 
 <!--
 **Sonrics7/Sonrics7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
